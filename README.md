@@ -50,17 +50,30 @@
 
 ## 5. 실행 방법
 
-저장소 클론 및 폴더 이동
+1. 저장소 클론 및 폴더 이동
 ```bash
 git clone [https://github.com/jaeyoungshin3572/Termproject_Number_Baseball.git](https://github.com/jaeyoungshin3572/Termproject_Number_Baseball.git)
 cd Termproject_Number_Baseball
 ```
 
+2. 게임 실행 (Python 3.9 이상 환경)
+```bash
+# Windows (Python 런처 사용 시)
+py -3 main.py
+
+# 일반 Python 3.9+ 환경 / Mac / Linux
+python main.py
+# 또는
+python3 main.py
+```
+
+---
+
 ## 6. 팀원 역할 분담 및 파일 구성
 
-| 팀원 | 핵심 역할 | 담당 파일 | 주요 작업 내용 |
-| :-: | :-: | :-: | :-- |
-| 신재영 | 초기 구축·통합 및 문서화 | `main.py`, `requirements.txt`, `README.md` | 저장소 생성 및 초기 파일 뼈대·함수 규격 세팅, 메인 게임 루프(9회 시도·힌트 분기·승패/전적 출력·재시작) 연결, 팀원 PR 검토 및 `main` 머지 |
-| 허은진 | 생성 및 판정 | `engine.py` | 1~9 중 중복 없는 3자리 정답 생성, 입력값 유효성 검사, 스트라이크(S)·볼(B) 판정 로직 구현 |
-| 황현서 | 힌트 | `hint.py` | 게임당 최대 3회 힌트 횟수 관리, 이미 공개된 숫자 제외 후 정답 포함 숫자 1개 무작위 반환, 힌트 소진 안내 처리 |
-| 곽선유 | 전적 기록 | `stats.py` | `stats.json` 읽기/쓰기(첫 실행 시 자동 생성), 게임 종료 시 승/패 및 시도 횟수 기록, 누적 승률 및 평균·최소 시도 횟수 계산 |
+| 팀원  | 핵심 역할 | 담당 파일 | 주요 작업 내용 |
+| :-:  | :-: | :-: | :-- |
+| 신재영  | 초기 구축·통합 및 문서화 | `main.py`, `requirements.txt`, `README.md` | 저장소 생성 및 초기 파일 뼈대·함수 규격 세팅, 메인 게임 루프(9회 시도·힌트 분기·승패/전적 출력·재시작) 연결, 팀원 PR 검토 및 `main` 머지 |
+| 허은진  | 생성 및 판정 | `engine.py` | 1~9 중 중복 없는 3자리 정답 생성, 입력값 유효성 검사, 스트라이크(S)·볼(B) 판정 로직 구현 |
+| 황현서  | 힌트 | `hint.py` | 게임당 최대 3회 힌트 횟수 관리, 이미 공개된 숫자 제외 후 정답 포함 숫자 1개 무작위 반환, 힌트 소진 안내 처리 |
+| 곽선유  | 전적 기록 | `stats.py` | `stats.json` 읽기/쓰기(첫 실행 시 자동 생성), 게임 종료 시 승/패 및 시도 횟수 기록, 누적 승률 및 평균·최소 시도 횟수 계산 |
