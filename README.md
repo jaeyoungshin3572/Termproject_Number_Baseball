@@ -35,7 +35,8 @@
 
 <img width="601" height="270" alt="image" src="https://github.com/user-attachments/assets/4e091fb3-1c1b-44ba-a47e-180a0583278b" />
 
-<img width="686" height="345" alt="image" src="https://github.com/user-attachments/assets/cc3a0cdf-4068-4282-939a-149b7ab80d58" />
+<img width="598" height="354" alt="image" src="https://github.com/user-attachments/assets/8051a6ad-c388-47b2-a9d6-f951108880e2" />
+
 
 ---
 
@@ -71,7 +72,7 @@ python3 main.py
 
 ## 6. 팀원 역할 분담 및 파일 구성
 
-| 팀원  | 핵심 역할 | 담당 파일 | 주요 작업 내용 |
+| 팀구성  | 핵심 역할 | 담당 파일 | 주요 작업 내용 |
 | :-:  | :-: | :-: | :-- |
 | 신재영  | 초기 구축·통합 및 문서화 | `main.py`, `requirements.txt`, `README.md` | 저장소 생성 및 초기 파일 뼈대·함수 규격 세팅, 메인 게임 루프(9회 시도·힌트 분기·승패/전적 출력·재시작) 연결, 팀원 PR 검토 및 `main` 머지 |
 | 허은진  | 생성 및 판정 | `engine.py` | 1~9 중 중복 없는 3자리 정답 생성, 입력값 유효성 검사, 스트라이크(S)·볼(B) 판정 로직 구현 |
