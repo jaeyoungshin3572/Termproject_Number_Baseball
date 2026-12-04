@@ -72,9 +72,39 @@ python3 main.py
 
 ## 6. 팀원 역할 분담 및 파일 구성
 
-| 팀구성  | 핵심 역할 | 담당 파일 | 주요 작업 내용 |
-| :-:  | :-: | :-: | :-- |
-| 신재영  | 초기 구축·통합 및 문서화 | `main.py`, `requirements.txt`, `README.md` | 저장소 생성 및 초기 파일 뼈대·함수 규격 세팅, 메인 게임 루프(9회 시도·힌트 분기·승패/전적 출력·재시작) 연결, 팀원 PR 검토 및 `main` 머지 |
-| 허은진  | 생성 및 판정 | `engine.py` | 1~9 중 중복 없는 3자리 정답 생성, 입력값 유효성 검사, 스트라이크(S)·볼(B) 판정 로직 구현 |
-| 황현서  | 힌트 | `hint.py` | 게임당 최대 3회 힌트 횟수 관리, 이미 공개된 숫자 제외 후 정답 포함 숫자 1개 무작위 반환, 힌트 소진 안내 처리 |
-| 곽선유  | 전적 기록 | `stats.py` | `stats.json` 읽기/쓰기(첫 실행 시 자동 생성), 게임 종료 시 승/패 및 시도 횟수 기록, 누적 승률 및 평균·최소 시도 횟수 계산 |
+<table>
+  <thead>
+    <tr>
+      <th width="90">팀원</th>
+      <th width="150">핵심 역할</th>
+      <th width="170">담당 파일</th>
+      <th>주요 작업 내용</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>신재영</strong></td>
+      <td>초기 구축·통합 및 문서화</td>
+      <td><code>main.py</code>, <code>requirements.txt</code>, <code>README.md</code></td>
+      <td>저장소 생성 및 초기 파일 뼈대·함수 규격 세팅, 메인 게임 루프(9회 시도·힌트 분기·승패/전적 출력·재시작) 연결, 팀원 PR 검토 및 <code>main</code> 머지</td>
+    </tr>
+    <tr>
+      <td><strong>허은진</strong></td>
+      <td>생성 및 판정</td>
+      <td><code>engine.py</code></td>
+      <td>1~9 중 중복 없는 3자리 정답 생성, 입력값 유효성 검사, 스트라이크(S)·볼(B) 판정 로직 구현</td>
+    </tr>
+    <tr>
+      <td><strong>황현서</strong></td>
+      <td>힌트</td>
+      <td><code>hint.py</code></td>
+      <td>게임당 최대 3회 힌트 횟수 관리, 이미 공개된 숫자 제외 후 정답 포함 숫자 1개 무작위 반환, 힌트 소진 안내 처리</td>
+    </tr>
+    <tr>
+      <td><strong>곽선유</strong></td>
+      <td>전적 기록</td>
+      <td><code>stats.py</code></td>
+      <td><code>stats.json</code> 읽기/쓰기(첫 실행 시 자동 생성), 게임 종료 시 승/패 및 시도 횟수 기록, 누적 승률 및 평균·최소 시도 횟수 계산</td>
+    </tr>
+  </tbody>
+</table>
